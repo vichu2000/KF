@@ -67,7 +67,7 @@ const CorrelationHeatmap = () => {
       <div className="mt-4 flex items-center justify-center gap-4 text-xs">
         <div className="flex items-center gap-2">
           <div className="w-4 h-4 bg-emerald-600 rounded"></div>
-          <span>Strong Positive (>0.7)</span>
+          <span>Strong Positive (&gt;0.7)</span>
         </div>
         <div className="flex items-center gap-2">
           <div className="w-4 h-4 bg-gray-300 rounded"></div>
@@ -75,7 +75,7 @@ const CorrelationHeatmap = () => {
         </div>
         <div className="flex items-center gap-2">
           <div className="w-4 h-4 bg-red-600 rounded"></div>
-          <span>Strong Negative (<-0.7)</span>
+          <span>Strong Negative (&lt;-0.7)</span>
         </div>
       </div>
     </div>
