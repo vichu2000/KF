@@ -169,7 +169,6 @@ const ServiceDeliveryEfficiency = () => {
   };
 
   // Compute KPIs for current layer set (uses top priority layer)
-  import { selectKPIsForLayers } from './layers/selectors';
   const currentKPIs = selectKPIsForLayers(selectedLayers, getNormalizedFilters());
 
   const kpiSections = [
