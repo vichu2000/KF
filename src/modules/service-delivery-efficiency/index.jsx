@@ -12,6 +12,7 @@ import Input from '../../components/ui/Input';
 import LayerBar from '../../components/ui/LayerBar';
 import registry from './layers/registry';
 import { resolveConfig, PRIORITY } from '../../lib/layers/merge';
+import { selectKPIsForLayers } from './layers/selectors';
 
 const ServiceDeliveryEfficiency = () => {
   const [lastUpdated, setLastUpdated] = useState(new Date());
