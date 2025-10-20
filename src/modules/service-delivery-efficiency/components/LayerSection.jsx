@@ -1,7 +1,7 @@
 import React from 'react';
 import Icon from '../../../components/AppIcon';
 
-const LayerSection = ({ layer, title, description, kpis, mainVisual, alerts, supportingVisuals, headerColor, icon }) => {
+const LayerSection = ({ layer, title, description, kpiCards, mainVisual, alerts, supportingVisuals, headerColor, icon }) => {
   return (
     <div className="space-y-8 animate-fadeIn">
       {/* Section Header */}
@@ -22,15 +22,7 @@ const LayerSection = ({ layer, title, description, kpis, mainVisual, alerts, sup
       <div className="space-y-4">
         <div className="text-sm font-semibold text-muted-foreground uppercase">Key Performance Indicators</div>
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
-          {kpis && kpis.map((kpi) => (
-            <div key={kpi.id} title={kpi.description}>
-              {React.cloneElement(React.Children.only(
-                <div>
-                  {/* This will be replaced by KPICard in the parent */}
-                </div>
-              ), { kpi })}
-            </div>
-          ))}
+          {kpiCards}
         </div>
       </div>
 
